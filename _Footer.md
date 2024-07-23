@@ -1,0 +1,1 @@
+[https://mineshack.com.br/](https://mineshack.com.br/)
